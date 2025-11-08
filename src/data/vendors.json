@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "Campus Café",
+    "category": "Food",
+    "location": "Main Building",
+    "phone": "+1234567890",
+    "email": "cafe@campus.edu",
+    "description": "Fresh coffee and pastries for students",
+    "verified": true,
+    "rating": 4.5,
+    "totalOrders": 150,
+    "userId": "vendor1",
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24"
+  },
+  {
+    "id": "2",
+    "name": "Tech Supplies",
+    "category": "Electronics",
+    "location": "Engineering Building",
+    "phone": "+1234567891",
+    "email": "tech@campus.edu",
+    "description": "Laptops, accessories, and gadgets",
+    "verified": true,
+    "rating": 4.8,
+    "totalOrders": 230,
+    "userId": "vendor2",
+    "image": "https://images.unsplash.com/photo-1519558260268-cde7e03a0152"
+  },
+  {
+    "id": "3",
+    "name": "BookHub",
+    "category": "Books",
+    "location": "Library Area",
+    "phone": "+1234567892",
+    "email": "books@campus.edu",
+    "description": "Textbooks and study materials",
+    "verified": true,
+    "rating": 4.6,
+    "totalOrders": 180,
+    "userId": "vendor3",
+    "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d"
+  },
+  {
+    "id": "4",
+    "name": "Fashion Corner",
+    "category": "Clothing",
+    "location": "Student Center",
+    "phone": "+1234567893",
+    "email": "fashion@campus.edu",
+    "description": "Trendy apparel and accessories",
+    "verified": false,
+    "rating": 4.2,
+    "totalOrders": 95,
+    "userId": "vendor4",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050"
+  }
+]

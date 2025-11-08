@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "email": "john@campus.edu",
+    "password": "password123",
+    "phone": "+1234567890",
+    "role": "student",
+    "wallet": 500.0,
+    "favorites": ["1", "2"]
+  },
+  {
+    "id": "vendor1",
+    "name": "Maria Garcia",
+    "email": "maria@campus.edu",
+    "password": "password123",
+    "phone": "+1234567891",
+    "role": "vendor",
+    "wallet": 1200.0,
+    "favorites": []
+  },
+  {
+    "id": "vendor2",
+    "name": "James Smith",
+    "email": "james@campus.edu",
+    "password": "password123",
+    "phone": "+1234567892",
+    "role": "vendor",
+    "wallet": 1800.0,
+    "favorites": []
+  },
+  {
+    "id": "vendor3",
+    "name": "Sarah Johnson",
+    "email": "sarah@campus.edu",
+    "password": "password123",
+    "phone": "+1234567893",
+    "role": "vendor",
+    "wallet": 950.0,
+    "favorites": []
+  },
+  {
+    "id": "vendor4",
+    "name": "Mike Brown",
+    "email": "mike@campus.edu",
+    "password": "password123",
+    "phone": "+1234567894",
+    "role": "vendor",
+    "wallet": 650.0,
+    "favorites": []
+  },
+  {
+    "id": "admin1",
+    "name": "Admin User",
+    "email": "admin@campus.edu",
+    "password": "admin123",
+    "phone": "+1234567895",
+    "role": "admin",
+    "wallet": 0,
+    "favorites": []
+  }
+]

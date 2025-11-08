@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "Cappuccino",
+    "vendorId": "1",
+    "price": 4.5,
+    "category": "Beverages",
+    "description": "Freshly brewed cappuccino",
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d",
+    "status": "approved"
+  },
+  {
+    "id": "2",
+    "name": "Laptop Charger",
+    "vendorId": "2",
+    "price": 25.99,
+    "category": "Electronics",
+    "description": "Universal laptop charger 65W",
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1593642532400-2682810df593",
+    "status": "approved"
+  },
+  {
+    "id": "3",
+    "name": "Physics Textbook",
+    "vendorId": "3",
+    "price": 45.0,
+    "category": "Books",
+    "description": "Introduction to Physics - 10th Edition",
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1589998059171-988d887df646",
+    "status": "approved"
+  },
+  {
+    "id": "4",
+    "name": "Campus Hoodie",
+    "vendorId": "4",
+    "price": 35.0,
+    "category": "Clothing",
+    "description": "Comfortable cotton hoodie",
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7",
+    "status": "approved"
+  },
+  {
+    "id": "5",
+    "name": "Croissant",
+    "vendorId": "1",
+    "price": 3.5,
+    "category": "Food",
+    "description": "Buttery fresh croissant",
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a",
+    "status": "approved"
+  },
+  {
+    "id": "6",
+    "name": "Wireless Mouse",
+    "vendorId": "2",
+    "price": 15.99,
+    "category": "Electronics",
+    "description": "Ergonomic wireless mouse",
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db",
+    "status": "approved"
+  }
+]
